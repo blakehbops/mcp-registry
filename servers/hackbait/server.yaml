@@ -1,0 +1,22 @@
+name: hackbait
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: security
+  tags:
+    - security
+    - website
+    - scanning
+    - remote
+about:
+  title: Hackbait
+  description: Check how a website looks to attackers from the outside, and see how to fix it.
+  icon: https://hackbait.com/hackbait-assets/logo-512.png
+remote:
+  transport_type: streamable-http
+  url: https://hackbait.com/mcp
+oauth:
+  - provider: hackbait
+    secret: hackbait.personal_access_token
+    env: HACKBAIT_PERSONAL_ACCESS_TOKEN
